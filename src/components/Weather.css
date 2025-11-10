@@ -1,0 +1,22 @@
+.weather-box {
+  margin-top: 2rem;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  display: inline-block;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.weather-box h2 {
+  margin-bottom: 10px;
+}
+
+.weather-box .temp {
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+.weather-box .details {
+  margin-top: 10px;
+  font-size: 1.1rem;
+}
